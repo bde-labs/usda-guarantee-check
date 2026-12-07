@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "usda-guarantee-check"
+version = "0.1.0"
+description = "Recheck USDA guaranteed loan fees, household income and debt ratios on made-up loans with exact decimal math."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["mortgage", "usda", "rural-housing", "guarantee-fee", "dti", "decimal", "compliance", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+usda-guarantee-check = "usda_guarantee_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/usda-guarantee-check"
+Repository = "https://github.com/bde-labs/usda-guarantee-check"
+Issues = "https://github.com/bde-labs/usda-guarantee-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["usda_guarantee_check*"]
