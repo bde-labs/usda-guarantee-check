@@ -1,0 +1,114 @@
+{
+  "settings": {
+    "fiscal_year": "FY2027",
+    "rounding": "cent_half_up",
+    "annual_fee_average": "start_of_month",
+    "deduction_regime": "hb_2025",
+    "deduction_amounts": null,
+    "income_limit": "120000"
+  },
+  "household": [
+    {
+      "role": "head",
+      "age": 40,
+      "on_note": true,
+      "full_time_student": false,
+      "disabled": false,
+      "annual_earned": "60000",
+      "annual_other": "0",
+      "assets": [
+        {
+          "balance": "12000",
+          "rate": "0.0050"
+        }
+      ]
+    },
+    {
+      "role": "spouse",
+      "age": 38,
+      "on_note": true,
+      "full_time_student": false,
+      "disabled": false,
+      "annual_earned": "32638.80",
+      "annual_other": "0",
+      "assets": []
+    },
+    {
+      "role": "other",
+      "age": 5,
+      "on_note": false,
+      "full_time_student": false,
+      "disabled": false,
+      "annual_earned": "0",
+      "annual_other": "0",
+      "assets": []
+    },
+    {
+      "role": "other",
+      "age": 8,
+      "on_note": false,
+      "full_time_student": false,
+      "disabled": false,
+      "annual_earned": "0",
+      "annual_other": "0",
+      "assets": []
+    },
+    {
+      "role": "other",
+      "age": 10,
+      "on_note": false,
+      "full_time_student": false,
+      "disabled": false,
+      "annual_earned": "0",
+      "annual_other": "0",
+      "assets": []
+    }
+  ],
+  "deductions": {
+    "child_care": [
+      {
+        "amount": "2400",
+        "earnings": "32638.80"
+      }
+    ],
+    "disability": [],
+    "medical": "0"
+  },
+  "loan": {
+    "appraised_value": "285000",
+    "purchase_price": "280000",
+    "eligible_costs": "0",
+    "fee_financed": "all",
+    "note_rate": "0.06",
+    "term_months": 360,
+    "monthly_taxes": "300",
+    "monthly_insurance": "120",
+    "hoa": "0",
+    "new_construction_without_warranty": false,
+    "refinance": false
+  },
+  "debts": [
+    {
+      "type": "student",
+      "payment": "0",
+      "balance": "20000",
+      "months_left": 120
+    }
+  ],
+  "waiver": {
+    "gus_result": "accept",
+    "credit_scores": [
+      740,
+      712
+    ],
+    "compensating_factors": []
+  },
+  "stated": {
+    "total_loan": "282828.28",
+    "upfront_fee": "2828.28",
+    "first_year_monthly_fee": "82.03",
+    "adjusted_income": "88798.80",
+    "piti_ratio": "28.47",
+    "td_ratio": "29.76"
+  }
+}
